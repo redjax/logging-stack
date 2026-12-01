@@ -79,7 +79,7 @@ services:
 
   grafana:
     # renovate: datasource=docker depName=grafana/grafana
-    image: grafana/grafana:${GRAFANA_IMAGE:-13.3.1}
+    image: grafana/grafana:${GRAFANA_IMAGE:-13.3.2}
     restart: unless-stopped
     cpus: "${GRAFANA_CPUS:-1.0}"
     mem_limit: "${GRAFANA_MEM_LIMIT:-256M}"
