@@ -36,7 +36,7 @@ services:
 
   prometheus:
     # renovate: datasource=docker depName=prom/prometheus
-    image: prom/prometheus:${PROMETHEUS_IMAGE:-v3.16.0}
+    image: prom/prometheus:${PROMETHEUS_IMAGE:-v3.17.0}
     restart: unless-stopped
     cpus: "${PROMETHEUS_CPUS:-0.5}"
     mem_limit: "${PROMETHEUS_MEM_LIMIT:-384M}"
